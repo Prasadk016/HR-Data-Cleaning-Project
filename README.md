@@ -43,4 +43,3 @@ This project focuses on cleaning and preparing a simulated HR employee dataset u
 ## Conclusion
 This project helped me understand the importance of data cleaning and preparation. I learned how to use Python and Excel to handle missing values, remove duplicates, and prepare HR data for analysis.
 
-**Note:** This project uses simulated employee data and does not contain real employee information.
