@@ -1,0 +1,16 @@
+Raw rows: 505
+Cleaned rows: 500
+Rows removed: 5
+Duplicate employee IDs remaining: 0
+Missing cells remaining: 0
+
+Numeric summary:
+              Age  Annual_Salary_INR  Performance_Rating  Attendance_Percent  Job_Satisfaction
+count  500.000000       5.000000e+02          500.000000          500.000000         500.00000
+mean    40.180000       1.051274e+06            3.340000           91.524200           3.06000
+std     11.372875       4.359088e+05            1.042388            4.856171           1.37265
+min     21.000000       2.840000e+05            1.000000           73.800000           1.00000
+25%     30.000000       6.760000e+05            3.000000           88.400000           2.00000
+50%     40.000000       1.046000e+06            3.000000           91.800000           3.00000
+75%     50.000000       1.424500e+06            4.000000           95.000000           4.00000
+max     60.000000       1.798000e+06            5.000000          100.000000           5.00000
